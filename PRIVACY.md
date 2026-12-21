@@ -64,8 +64,6 @@ De acordo com a Lei Geral de Proteção de Dados (LGPD – Lei nº 13.709/2018),
 - Solicitar exclusão dos seus dados;
 - Revogar o consentimento, quando aplicável.
 
-Para exercer esses direitos, entre em contato pelo e-mail: [SEU E-MAIL].
-
 8. Menores de idade
 
 O Bot não é direcionado a crianças menores de 13 anos. O uso do Discord exige idade mínima de 13 anos (ou a idade mínima exigida pelo seu país).
