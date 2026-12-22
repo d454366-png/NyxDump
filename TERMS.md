@@ -1,6 +1,6 @@
 📄 TERMOS DE SERVIÇO – NyxDump
 
-Última atualização: [DATA]
+Última atualização: [21/12/2026]
 Versão: 1.0
 
 1. Aceitação dos termos
